@@ -12,32 +12,32 @@ About Me
 Computer Science graduate with hands-on experience in **Core Java, Spring Boot, and Microservices architecture**.  
 I build scalable backend systems using modern tools like **Kafka, Redis, Docker**, and cloud-ready architectures.
 
-✔ Passionate about Backend Development  
-✔ Currently looking for **Java Backend Developer roles**
+ Passionate about Backend Development  
+ Currently looking for **Java Backend Developer roles**
 
 
  Tech Stack
 
-### 💻 Languages
+###  Languages
 - Java (Core Java, OOP, Collections, Stream API, Java 8+)
 
-### ⚙️ Frameworks & Tools
+###  Frameworks & Tools
 - Spring Boot, Spring MVC, Spring Data JPA, Hibernate ORM, Spring Security  
 - Microservices, REST APIs, API Gateway, Eureka Service Discovery  
 - Apache Kafka, Redis  
 - Maven, Docker, Git, Postman  
 
-### 🗄️ Databases
+###  Databases
 - MySQL, Oracle SQL, MongoDB  
 
-### 📊 Monitoring & Logging
+###  Monitoring & Logging
 - SLF4J, ELK Stack (Elasticsearch, Logstash, Kibana)
 
 ---
 
 ##  Projects
 
-### 🔹 Health Tracker System
+###  Health Tracker System
 🔗 https://github.com/mdasaddev/health-tracker  
 
 - Built a **microservices-based health platform** (Auth, Appointment, Notification)
@@ -48,7 +48,7 @@ I build scalable backend systems using modern tools like **Kafka, Redis, Docker*
 
 ---
 
-### 🔹 Employee Management System
+###  Employee Management System
 🔗 https://github.com/mdasaddev/employee-management  
 
 - Developed full-stack app using **Spring Boot MVC**
