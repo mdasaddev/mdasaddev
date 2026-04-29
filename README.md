@@ -1,13 +1,13 @@
  Hi, I'm MD Asad 
 
-🚀 **Java Backend Developer | Spring Boot | Microservices | Kafka**
+ Java Backend Developer | Spring Boot | Microservices | Kafka**
 
 📍 Hyderabad, India  
 📧 mdasadsheikh10@gmail.com  
 🔗 [LinkedIn](https://linkedin.com/in/md-asad10)  
 💻 [GitHub](https://github.com/mdasaddev)
 
- 👨‍💻 About Me
+About Me
 
 Computer Science graduate with hands-on experience in **Core Java, Spring Boot, and Microservices architecture**.  
 I build scalable backend systems using modern tools like **Kafka, Redis, Docker**, and cloud-ready architectures.
@@ -16,7 +16,7 @@ I build scalable backend systems using modern tools like **Kafka, Redis, Docker*
 ✔ Currently looking for **Java Backend Developer roles**
 
 
- 🛠️ Tech Stack
+ Tech Stack
 
 ### 💻 Languages
 - Java (Core Java, OOP, Collections, Stream API, Java 8+)
@@ -35,7 +35,7 @@ I build scalable backend systems using modern tools like **Kafka, Redis, Docker*
 
 ---
 
-## 🚀 Projects
+##  Projects
 
 ### 🔹 Health Tracker System
 🔗 https://github.com/mdasaddev/health-tracker  
@@ -57,7 +57,7 @@ I build scalable backend systems using modern tools like **Kafka, Redis, Docker*
 - Designed clean UI with **Thymeleaf**
 
 
-🌱 Currently Learning
+ Currently Learning
 
 - Advanced Microservices Patterns  
 - System Design  
@@ -65,11 +65,11 @@ I build scalable backend systems using modern tools like **Kafka, Redis, Docker*
 
 ---
 
-📫 Let's Connect
+Let's Connect
 
 - LinkedIn: https://linkedin.com/in/md-asad10  
 - Email: mdasadsheikh10@gmail.com  
 
 ---
 
-⭐ *“Building scalable backend systems and continuously improving.”*
+ *“Building scalable backend systems and continuously improving.”*
